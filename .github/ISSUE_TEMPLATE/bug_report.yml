@@ -1,0 +1,37 @@
+name: Bug report
+description: A search, price, page or email that went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did (route, dates, page) and what you saw.
+      placeholder: Searched Lahore to Dubai, 12 to 19 March, round trip, and got "No fares found".
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Live site (flycompare-ai.vercel.app)
+        - Running locally
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome on Windows, Safari on iPhone
+  - type: textarea
+    id: details
+    attributes:
+      label: Screenshot or error message (optional)
+      description: Remove anything personal first, and never paste your .env file, API tokens or passwords.

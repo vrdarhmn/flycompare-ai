@@ -1,0 +1,15 @@
+name: Feature idea
+description: Something new FlyCompare could do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should FlyCompare do?
+      placeholder: Let me set a price alert for a whole month instead of exact dates.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?

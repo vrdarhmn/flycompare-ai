@@ -3,7 +3,7 @@
 **Compare real flight fares, see how they change, and get emailed when your trip gets cheaper.**
 A full-stack portfolio project: React + TypeScript frontend, FastAPI backend, PostgreSQL, real fare data and a strict rule that nothing on screen is invented.
 
-**Live demo:** _coming soon_ · **Case study:** the in-app [How it's built](#how-its-built) page
+**Live demo:** [flycompare-ai.vercel.app](https://flycompare-ai.vercel.app) · **Case study:** the in-app [How it's built](#how-its-built) page
 
 ![Home page](docs/screenshots/home.png)
 
@@ -37,7 +37,7 @@ flowchart LR
 - **Frontend:** React 18, TypeScript, Vite, Recharts, MapLibre GL; hash routing; typed API client.
 - **Backend:** FastAPI, Pydantic, SQLAlchemy; providers behind one interface (`backend/app/providers`), business logic in services, versioned migrations applied on start-up.
 - **Data honesty:** demo and sandbox providers are refused outside development; currencies and data sources are never mixed in one statistic; services with no real inventory (hotels, cars, tours) are switched off rather than faked.
-- **Security:** scrypt passwords, server-side sessions stored as SHA-256 hashes in HttpOnly cookies, CSRF header on state-changing requests, per-user scoping of every account endpoint, rate limits, no secrets in the repository.
+- **Security:** scrypt passwords, server-side sessions stored as SHA-256 hashes in HttpOnly cookies, CSRF header on state-changing requests, per-user scoping of every account endpoint, rate limits, no secrets in the repository. See [SECURITY.md](SECURITY.md) to report a problem.
 
 ## Run it locally
 Requirements: Python 3.12+, Node 20+.
