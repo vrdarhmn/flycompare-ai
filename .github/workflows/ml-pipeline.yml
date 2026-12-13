@@ -16,10 +16,10 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.14"
           cache: "pip"
@@ -32,7 +32,7 @@ jobs:
 
       - name: Find previous successful ML run
         id: previous-run
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             const currentRunId = context.runId;
@@ -79,7 +79,7 @@ jobs:
 
       - name: Download previous ML artifact
         if: steps.previous-run.outputs.run_id != ''
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: flycompare-ml-results
           path: previous-model
@@ -114,7 +114,7 @@ jobs:
 
       - name: Upload model and evaluation report
         if: success()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: flycompare-ml-results
           path: |
